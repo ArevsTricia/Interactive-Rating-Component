@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: hsl(216, 12%, 8%);
+
+}
+
+.container1 {
+    display: flex;
+    flex-direction: column;
+    background: hsl(213, 19%, 18%);
+    padding: 32px;
+    border-radius: 24px;
+    gap: 20px;
+}
+
+.star-icon {
+    border-radius: 50%;
+    padding: 16px;
+    background: hsla(217, 12%, 63%, 0.1);
+}
+
+.content {
+    max-width: 360px;
+
+}
+
+.title {
+    margin-bottom: 12px;
+    color: white;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.details {
+    color: hsl(217, 12%, 63%);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.ratings {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li {
+    background: hsla(217, 12%, 63%, 0.1);
+    color: hsl(217, 12%, 63%);
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    cursor: pointer;
+    transition: .15s;
+}
+
+li:hover {
+    background: hsl(25, 97%, 53%);
+    color: hsl(213, 19%, 18%);
+}
+
+.ratings li.active {
+  background: white;
+  color: hsl(213, 19%, 18%);
+}
+
+button {
+    margin-top: 10px;
+    border: none;
+    padding: 12px;
+    background: hsl(25, 97%, 53%);
+    border-radius: 24px;
+    color: hsl(213, 19%, 18%);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .15s;
+    outline: none;
+}
+
+button:hover {
+    background: white;
+}
+
+.container2 {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: hsl(213, 19%, 18%);
+    padding: 44px 28px;
+    border-radius: 24px;
+    gap: 20px;
+    max-width: 420px;
+}
+
+.thank-you {
+    width: 180px;
+    height: auto;
+    margin-bottom: 16px;
+}
+
+.result {
+    color: hsla(25, 97%, 53%, .7);
+    font-weight: 400;
+    font-size: 16px;
+    background: hsla(217, 12%, 63%, 0.1);
+    padding: 8px 16px;
+    border-radius: 24px;
+    margin-bottom: 12px;
+}
+
+.content1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 48ch;
+}
+
+.title1 {
+    margin-bottom: 12px;
+    color: white;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.details1 {
+    color: hsl(217, 12%, 63%);
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+@media screen and (max-width:425px) {
+    .container1 {
+        padding: 24px;
+        gap: 20px;
+        border-radius: 16px;
+    }
+
+    .star-icon {
+        padding: 12px;
+    }
+
+    .content {
+        max-width: 280px;
+        margin-bottom: 12px;
+    }
+
+    .title {
+        margin-bottom: 10px;
+        font-size: 24px;
+    }
+
+    .details {
+        font-size: 14px;
+    }
+
+    li {
+        font-size: 14px;
+        width: 44px;
+        height: 44px;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .container2 {
+        padding: 36px 20px;
+        border-radius: 16px;
+        max-width: 320px;
+    }
+
+    .thank-you {
+        width: 140px;
+        margin-bottom: 12px;
+    }
+
+    .result {
+        font-size: 14px;
+        padding: 8px 16px;
+        margin-bottom: 8px;
+    }
+
+    .content1 {
+        max-width: 40ch;
+    }
+
+    .title1 {
+        font-size: 24px;
+    }
+
+    .details1 {
+        font-weight: 400;
+        font-size: 14px;
+    }
+
+
+}
